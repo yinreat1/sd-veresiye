@@ -1,0 +1,4 @@
+# Cloudflare Pages project name must match this value.
+name = "sd-veresiye"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-25"
